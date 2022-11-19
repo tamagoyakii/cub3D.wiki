@@ -6,4 +6,5 @@
 |배재영 🐰|[@jabae](https://github.com/pearpearB)|
 # Proceedings
 + [221119](https://github.com/tamagoyakii/cub3D/wiki/221119)
+# Rules
 
